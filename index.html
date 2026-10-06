@@ -2,40 +2,182 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <title>Paniz Damghani</title>
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+        <meta name="description" content="Paniz Damghani – Computer Engineering student focused on web development and software engineering.">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Paniz Damghani - Computer Engineering Student</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet"  href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <div id="particles-js"></div>
+        
         <header>
             <div class="logo">
                 <span class="bracket">&lt;</span>
                 PD
                 <span class="bracket">/&gt;</span>
             </div>
+
+            <button class="menu-toggle" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
             <nav>
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
-                <a href="contact.html">Contact Me</a>
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact Me</a>
             </nav>
         </header>
-        <section id="home">
-            <div class="hero-text">
-                <h1>Paniz Damghani</h1>
-                <h2>Computer Engineering Student</h2>
-                <h3>Passionate about web development and AI.</h3>
-            </div>
-            <div class="hero-pic">
-                <div class="glow"></div>
-                <img src= "me.jpg" alt="Paniz Damghani" >
-            </div>
-        </section>
-        <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-        <script src="particles.js"></script>
 
+        <main>
+
+            <section id="home">
+                <div class="hero-right">
+                    <img src="me.jpg" alt="Paniz Damghani">
+                </div>
+                <div class="hero-left">
+                    <div class="hero-eyebrow">
+                        <span class="dot"></span> Open to internships & collaborations
+                    </div>
+                    <h1 class="hero-name">Paniz Damghani</h1>
+                    <p class="hero-sub">Computer Engineering Student</p>
+                    <p class="hero-desc">Interested in web development and AI, with a focus on building practical projects and continuously improving my skills.</p>
+    
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">See my work</a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about">
+                <div class="about-inner">
+                    <h1>Hi, I'm Paniz Damghani</h1>
+                    <p>I'm a Computer Engineering student with a strong interest in software development, particularly web development and artificial intelligence.</p>
+                    <p>I enjoy turning ideas into working products and learning through hands-on projects. I'm currently looking for opportunities to grow, collaborate, and gain practical experience.</p>
+                    <h2>Skills</h2>
+                    
+                    <div class="skills-list">
+                        <span><i class="fa-brands fa-html5"></i> HTML</span>
+                        <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                        <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                        <span><i class="fa-solid fa-code"></i> C++</span>
+                        <span><i class="fa-brands fa-github"></i> Git & GitHub</span>
+                        <span><i class="fa-solid fa-cubes"></i> Object-Oriented Programming (OOP) </span>
+                        <span><i class="fa-solid fa-sitemap"></i> Data Structures & Algorithms </span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education">
+                <div class="education-inner">
+                    <h2>Education</h2>
+                    <div class="info-card">
+                        <h3>B.Sc. in Computer Engineering</h3>
+                        <p class="meta">University of Science and Culture · Tehran, Iran · 2024 – Expected 2028</p>
+                        <p class="label">Relevant Coursework</p>
+                        <div class="chips">
+                            <span>Data Structures</span>
+                            <span>Algorithm Design</span>
+                            <span>Computer Architecture</span>
+                            <span>Operating Systems</span>
+                            <span>Database Systems</span>  
+                        </div>
+                    </div>
+                    <div class="info-card" style="margin-top:24px;">
+                        <h3>Farzanegan High School (NODET) — Mathematics &amp; Physics</h3>
+                        <p class="meta">Tehran · Graduated 2024</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+            <div class="projects-inner">
+                <h1>Projects</h1>
+                <p class="projects-sub">Things I've built so far</p>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <h3>Cafe Bloom</h3>
+                        </div>
+                        <p>A multi-page restaurant website for a Tehran café, featuring a Persian RTL layout and fully responsive design.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Responsive design</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://panizdamghani.github.io/cafe-bloom/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/panizdamghani/cafe-bloom" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                        <div class="project-card">
+                            <div class="project-header">
+                                <i class = "fa-solid fa-user-astronaut"></i>
+                                <h3>Personal Portfolio</h3>
+                            </div>
+                            <p>A responsive single-page portfolio featuring hamburger navigation, scroll-aware active navigation, an animated particle background, and deployment on GitHub Pages.</p>
+                           <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>GitHub Pages</span>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://panizdamghani.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live 
+                                </a>
+                                <a href="https://github.com/panizdamghani/portfolio" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                </div>
+            </div>
+           </section>
+
+            <section id="contact">
+                <h1>Get in Touch</h1>
+                <p class="contact-tagline">Open to internship opportunities, collaborations, and meaningful projects.</p>
+                <div class="contact-grid">
+                    <a href="mailto:panizd85@gmail.com" class="contact-item" target="_blank">
+                        <div class="contact-icon-wrap">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <span> Email Me</span>
+                    </a>
+                    <a href="https://github.com/panizdamghani" class="contact-item" target="_blank">
+                        <div class="contact-icon-wrap">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <span>Github</span>
+                    </a>
+                    <a href="https://linkedin.com/in/paniz-damghani" class="contact-item" target="_blank">
+                        <div class="contact-icon-wrap">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <span>LinkedIn</span>    
+                    </a>
+                </div>
+            </section>
+ 
+        </main>
+         
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+    
     </body>
 </html>
